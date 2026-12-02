@@ -120,6 +120,27 @@ export function About() {
           </div>
         </section>
 
+        {/* Teaching */}
+        <section id="teaching">
+          <h2 className="mb-6 text-2xl font-bold">Teaching</h2>
+          <Card>
+            <CardHeader>
+              <CardTitle>Teaching Assistant — Sciences Po Paris</CardTitle>
+              <div className="text-sm text-muted-foreground">
+                Sept. 2025 – Present
+              </div>
+            </CardHeader>
+            <CardContent>
+              <p className="text-sm text-muted-foreground mb-3">
+                <strong>Instructor:</strong> Mathilde Emeriau
+              </p>
+              <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
+                <li>KAFP 3170, Policy Analysis and Policy Evaluation: quantitative methods for policy analysts</li>
+              </ul>
+            </CardContent>
+          </Card>
+        </section>
+
         {/* Quantitative Research Projects */}
         <section>
           <h2 className="mb-6 text-2xl font-bold">Quantitative Research Projects</h2>
