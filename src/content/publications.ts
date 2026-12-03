@@ -26,7 +26,7 @@ export const publications: Publication[] = [
   },
   {
     id: 'silence-pays',
-    title: 'When Silence Pays: Mandatory Disclosure and Strategic Concealment in Housing Markets',
+    title: 'Does Silence Pay? Mandatory Disclosure and Limited Attention in Housing Markets',
     authors: ['Bastien Patras'],
     year: 2025,
     status: 'working-paper',
@@ -40,7 +40,7 @@ export const publications: Publication[] = [
     tags: ['Mandatory-Disclosure', 'Housing-Markets', 'Information-Asymmetry', 'Unraveling', 'Energy-Economics', 'Structural-Estimation'],
     relatedIds: ['mandatory-disclosure', 'rental-tension'],
     bibtex: `@unpublished{patras2025silence,
-  title={When Silence Pays: Mandatory Disclosure and Strategic Concealment in Housing Markets},
+  title={Does Silence Pay? Mandatory Disclosure and Limited Attention in Housing Markets},
   author={Patras, Bastien},
   year={2025},
   note={Working Paper, Sciences Po}
